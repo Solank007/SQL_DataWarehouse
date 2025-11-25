@@ -105,7 +105,6 @@ data-warehouse-project/
 ├── README.md                    # Main project documentation
 ├── LICENSE
 ├── .gitignore
-└── requirements.txt
 ```
 
 ---
